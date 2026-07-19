@@ -1,0 +1,216 @@
+ Transaction ID ,DateOf_Purchase,Customer  Name,Product_Category,ProductName,Quantity_Sold, Unit_Price ,Store Location
+TX1173,2026.01.05,N/A,Electronics,Laptop,9,$1200.0,West
+TX1058,N/A,Ian Malcolm,  Office Supplies  ,Whiteboard,7,$45.0,West
+TX1027,"April 30, 2026",Hannah Abbott,  Home & Kitchen  ,Blender,9,  $89.99  ,East
+TX1180,05/07/2026,Laura Croft,home & kitchen,Coffee Maker,,,East
+TX1132,"February 06, 2026",  ,APPAREL,Jacket,7,$120.0,East
+TX1046,03/10/2026,null,office supplies,Stapler,8,,West
+TX1135,01-May-2026,Oscar Wilde,ELECTRONICS,Tablet,,,West
+TX1087,N/A,null,  Home & Kitchen  ,Air Fryer,8,$150.0,South
+TX1020,"June 12, 2026",  nancy drew ,HOME & KITCHEN,Toaster,8,$49.99,South
+TX1130,28-May-2026,Julia Roberts,  Office Supplies  ,Gel Pen Set,3,12.00,North
+TX1060,N/A,  nancy drew ,Electronics,Headphones,1,150.00,East
+TX1150,2026-05-21,Laura Croft,apparel,Sneakers,7,85.00,South
+TX1097,24-Apr-2026,null,apparel,Sneakers,2,  $85.00  ,North
+TX1126,2026.01.17,  alice smith ,  Apparel  ,T-Shirt,7,$20.0,East
+TX1085,2026.02.03,Laura Croft,APPAREL,Sneakers,9,$85.00,East
+TX1187,2026-03-26,  alice smith ,Apparel,Jeans,1,  $55.00  ,East
+TX1049,2026.04.14,Nancy Drew,apparel,Jeans,4,$55.0,North
+TX1056,"January 24, 2026",Bob Johnson,ELECTRONICS,Smartwatch,5,250.00,East
+TX1123,02/26/2026,Charlie Brown,Office Supplies,Stapler,9,,North
+TX1080,06/15/2026,Diana Prince,HOME & KITCHEN,Vacuum Cleaner,2,,West
+TX1076,2026-05-12,Fiona Gallagher,  Apparel  ,Jacket,1,  $120.00  ,East
+TX1152,2026.06.15,Alice Smith,Apparel,Sneakers,,85.00,South
+TX1185,05-Mar-2026,George Clark,office supplies,Gel Pen Set,7,$12.00,West
+TX1079,01/28/2026,George Clark,  Apparel  ,Sneakers,4,$85.00,South
+TX1001,N/A,Evan Wright,electronics,Tablet,-1,  $450.00  ,south
+TX1140,N/A,Diana Prince,electronics,Laptop,7,"$1,200.00",South
+TX1034,"March 13, 2026",Evan Wright,ELECTRONICS,Headphones,2,  $150.00  ,South
+TX1162,2026-04-23,Michael Scott,Office Supplies,Whiteboard,3,$45.00,East
+TX1081,09-Jun-2026,Nancy Drew,Apparel,T-Shirt,8,19.99,North
+TX1093,06-Apr-2026,,office supplies,Gel Pen Set,10,,East
+TX1068,N/A,George Clark,  Apparel  ,Jeans,9,,North
+TX1086,05/05/2026,Diana Prince,office supplies,Notebook,6,  $4.50  ,South
+TX1015,N/A,Michael Scott,  Home & Kitchen  ,Coffee Maker,4,120.00,North
+TX1014,01/24/2026,Charlie Brown,APPAREL,T-Shirt,,$20.0,East
+TX1098,01/09/2026,Bob Johnson,office supplies,Stapler,10,$8.5,North
+TX1141,2026.03.26,Nancy Drew,ELECTRONICS,Smartphone,10,800.00,North
+TX1072,2026.02.03,Alice Smith,Office Supplies,Notebook,6,$4.50,East
+TX1095,2026-03-06,Michael Scott,  Electronics  ,Headphones,2,$150.0,West
+TX1019,01/27/2026,Evan Wright,  Home & Kitchen  ,Toaster,10,49.99,West
+TX1006,"June 14, 2026",Charlie Brown,Office Supplies,Whiteboard,10,,west
+TX1017,14-May-2026,Oscar Wilde,  Office Supplies  ,Gel Pen Set,7,$12.00,North
+TX1120,2026.02.04,  HANNAH ABBOTT  ,Office Supplies,Gel Pen Set,-1,12.00,East
+,2026-03-27,Michael Scott,OFFICE SUPPLIES,Notebook,9,  $4.50  ,East
+TX1075,27-Apr-2026,Charlie Brown,ELECTRONICS,Laptop,3,$1200.0,West
+TX1149,03/22/2026,George Clark,APPAREL,Jacket,6,$120.00,South
+TX1145,N/A,George Clark,Electronics,Headphones,6,$150.0,West
+TX1121,"June 13, 2026",Nancy Drew,APPAREL,T-Shirt,3,$20.0,South
+,04/01/2026,Julia Roberts,  Electronics  ,Tablet,2,,North
+TX1148,2026-03-19,George Clark,  Office Supplies  ,Stapler,7,  $8.50  ,East
+TX1101,02/21/2026,  diana prince ,OFFICE SUPPLIES,Stapler,10,$8.5,West
+TX1069,"March 19, 2026",  kevin bacon ,Apparel,Jeans,2,$55.00,east
+TX1062,"June 22, 2026",Nancy Drew,  Apparel  ,T-Shirt,9,19.99,West
+TX1200,N/A,  julia roberts ,  Home & Kitchen  ,Coffee Maker,2,$120.0,West
+TX1002,N/A,Ian Malcolm,OFFICE SUPPLIES,Notebook,7,4.50,north
+TX1124,2026-05-25,Alice Smith,HOME & KITCHEN,Vacuum Cleaner,3,  $299.99  ,West
+TX1070,2026.06.12,Ian Malcolm,Office Supplies,Stapler,2,,South
+TX1041,06/26/2026,Diana Prince,OFFICE SUPPLIES,Notebook,5,,South
+TX1064,2026-05-07,Bob Johnson,  Apparel  ,Jeans,9,$55.0,North
+TX1012,"May 28, 2026",Diana Prince,home & kitchen,Blender,7,$89.99,North
+TX1128,"May 20, 2026",Ian Malcolm,APPAREL,Sneakers,5,$85.00,West
+TX1168,N/A,  bob johnson ,APPAREL,T-Shirt,10,19.99,North
+TX1024,2026.02.15,  ,Office Supplies,Desk Organizer,10,  $25.00  ,
+TX1190,2026-03-13,Michael Scott,home & kitchen,Coffee Maker,4,$120.00,South
+TX1131,N/A,Kevin Bacon,  Office Supplies  ,Stapler,7,,West
+TX1047,2026.03.24,N/A,electronics,Headphones,3,  $150.00  ,West
+TX1120,2026.02.04,Hannah Abbott,Office Supplies,Gel Pen Set,-1,12.00,East
+TX1140,N/A,Diana Prince,electronics,Laptop,7,"$1,200.00",South
+TX1127,"April 07, 2026",Bob Johnson,home & kitchen,Toaster,3,  $49.99  ,North
+TX1032,02-Jan-2026,Evan Wright,APPAREL,Jacket,8,120.00,West
+TX1155,N/A,Diana Prince,Office Supplies,Whiteboard,8,$45.0,
+TX1156,"February 20, 2026",  julia roberts ,  Home & Kitchen  ,Coffee Maker,2,120.00,East
+TX1091,29-Jan-2026,  diana prince ,Apparel,Jacket,2,$120.00,South
+TX1160,2026-05-25,Michael Scott,  Office Supplies  ,Gel Pen Set,3,$12.0,North
+TX1100,2026-02-04,Hannah Abbott,  Electronics  ,Headphones,2,  $150.00  ,South
+TX1073,02/24/2026,Kevin Bacon,  Office Supplies  ,Whiteboard,2,,North
+TX1137,2026.01.16,  alice smith ,Electronics,Laptop,3,"$1,200.00",South
+TX1111,N/A,Nancy Drew,  Apparel  ,Jacket,8,$120.0,East
+TX1167,06/26/2026,Oscar Wilde,  Office Supplies  ,Notebook,5,$4.50,West
+TX1065,2026-03-13,Laura Croft,home & kitchen,Toaster,6,$50.0,East
+TX1170,"February 12, 2026",Fiona Gallagher,Home & Kitchen,Air Fryer,4,,West
+TX1186,01/16/2026,Charlie Brown,  Electronics  ,Tablet,,$450.00,South
+TX1169,01/19/2026,George Clark,  Electronics  ,Headphones,5,  $150.00  ,South
+TX1066,2026-04-27,Kevin Bacon,  Electronics  ,Laptop,4,,South
+TX1008,"February 10, 2026",Alice Smith,OFFICE SUPPLIES,Whiteboard,9,,South
+TX1116,N/A,Bob Johnson,OFFICE SUPPLIES,Stapler,4,8.50,South
+TX1163,30-Jun-2026,Evan Wright,Electronics,Smartphone,1,  $800.00  ,South
+TX1182,"May 14, 2026",Laura Croft,electronics,Tablet,9,,North
+TX1053,"May 20, 2026",Hannah Abbott,Home & Kitchen,Vacuum Cleaner,4,$300.0,West
+TX1158,01/30/2026,Fiona Gallagher,APPAREL,Jacket,10,  $120.00  ,South
+TX1136,05/26/2026,Hannah Abbott,Office Supplies,Desk Organizer,8,  $25.00  ,West
+TX1113,2026-06-29,null,Apparel,Hoodie,4,$45.00,South
+TX1012,"May 28, 2026",Diana Prince,home & kitchen,Blender,7,$89.99,North
+TX1083,N/A,Bob Johnson,Home & Kitchen,Air Fryer,9,150.00,West
+TX1078,2026-04-28,Nancy Drew,  Apparel  ,Jeans,2,,West
+TX1054,"February 08, 2026",Alice Smith,Office Supplies,Notebook,2,$4.5,South
+TX1094,N/A,Hannah Abbott,electronics,Smartwatch,5,250.00,East
+TX1117,N/A,Oscar Wilde,Electronics,Laptop,6,"$1,200.00",South
+TX1042,06/28/2026,Kevin Bacon,  Electronics  ,Tablet,8,450.00,west
+TX1057,N/A,Michael Scott,APPAREL,Jacket,8,120.00,west
+TX1119,"January 10, 2026",Michael Scott,office supplies,Notebook,5,4.50,West
+TX1110,02/06/2026,Julia Roberts,ELECTRONICS,Laptop,6,,South
+TX1166,2026.02.03,Nancy Drew,electronics,Laptop,,  $1200.00  ,West
+TX1030,"May 02, 2026",Evan Wright,Office Supplies,Whiteboard,4,45.00,East
+TX1013,01/28/2026,Diana Prince,  Apparel  ,Hoodie,8,,North
+TX1088,29-Apr-2026,Michael Scott,HOME & KITCHEN,Coffee Maker,5,$120.00,North
+TX1090,16-Jun-2026,  michael scott ,Apparel,Hoodie,8,  $45.00  ,South
+TX1063,"March 01, 2026",Alice Smith,OFFICE SUPPLIES,Whiteboard,2,$45.0,North
+TX1036,"June 23, 2026",George Clark,  Home & Kitchen  ,Blender,10,$89.99,East
+TX1040,06/27/2026,Evan Wright,  Office Supplies  ,Stapler,6,$8.50,South
+TX1146,23-Jan-2026,Ian Malcolm,office supplies,Stapler,5,,South
+TX1157,2026.05.06,Kevin Bacon,apparel,Jacket,6,120.00,North
+TX1105,"June 25, 2026",Evan Wright,Home & Kitchen,Air Fryer,8,150.00,East
+TX1044,2026.03.18,George Clark,ELECTRONICS,Smartphone,5,$800.00,
+TX1003,04-Jun-2026,  ,electronics,Smartwatch,9,250.00,south
+TX1048,"March 31, 2026",Fiona Gallagher,Home & Kitchen,Toaster,8,,North
+TX1177,05/26/2026,Fiona Gallagher,electronics,Smartphone,-1,$800.00,West
+TX1035,N/A,Bob Johnson,OFFICE SUPPLIES,Desk Organizer,10,  $25.00  ,east
+,01/15/2026,Julia Roberts,ELECTRONICS,Headphones,3,150.00,
+TX1096,2026.04.05,Evan Wright,ELECTRONICS,Smartwatch,9,250.00,East
+TX1007,06/10/2026,Michael Scott,Apparel,Jeans,9,$55.00,East
+TX1178,2026.01.10,Michael Scott,  Apparel  ,Hoodie,4,$45.00,East
+TX1098,01/09/2026,Bob Johnson,office supplies,Stapler,10,$8.5,North
+TX1175,01/15/2026,Bob Johnson,ELECTRONICS,Headphones,,  $150.00  ,North
+TX1113,2026-06-29,null,Apparel,Hoodie,4,$45.00,South
+TX1114,2026.05.03,George Clark,  Office Supplies  ,Whiteboard,5,,East
+TX1051,N/A,Nancy Drew,  Office Supplies  ,Whiteboard,7,,South
+TX1005,N/A,Laura Croft,electronics,Smartphone,6,,East
+TX1103,27-Feb-2026,Ian Malcolm,  Office Supplies  ,Gel Pen Set,3,  $12.00  ,South
+TX1037,15-Jun-2026,Alice Smith,  Electronics  ,Smartwatch,8,250.00,West
+TX1104,2026.03.28,  alice smith ,  Electronics  ,Tablet,4,$450.0,East
+TX1154,"May 14, 2026",Fiona Gallagher,apparel,Sneakers,,$85.00,North
+TX1195,2026.02.16,Fiona Gallagher,home & kitchen,Vacuum Cleaner,8,299.99,South
+TX1010,"June 18, 2026",Ian Malcolm,APPAREL,Hoodie,5,,West
+TX1191,02/14/2026,Diana Prince,office supplies,Whiteboard,6,  $45.00  ,West
+TX1125,04/27/2026,Ian Malcolm,apparel,Sneakers,-1,  $85.00  ,
+TX1099,16-Jun-2026,  diana prince ,Home & Kitchen,Air Fryer,9,  $150.00  ,East
+TX1068,N/A,George Clark,  Apparel  ,Jeans,9,,North
+TX1095,2026-03-06,Michael Scott,  Electronics  ,Headphones,2,$150.0,West
+TX1115,N/A,Diana Prince,  Apparel  ,Sneakers,5,$85.0,East
+TX1196,N/A,Laura Croft,OFFICE SUPPLIES,Gel Pen Set,2,$12.00,West
+TX1074,01/08/2026,Evan Wright,office supplies,Desk Organizer,3,  $25.00  ,North
+TX1144,"April 26, 2026",Diana Prince,Apparel,Hoodie,2,$45.00,North
+,"March 04, 2026",  julia roberts ,APPAREL,Jacket,7,$120.00,North
+TX1026,28-Jun-2026,Ian Malcolm,  Apparel  ,Hoodie,-1,45.00,South
+TX1165,05-May-2026,,apparel,Sneakers,9,$85.0,East
+TX1069,"March 19, 2026",  KEVIN BACON  ,Apparel,Jeans,2,$55.00,east
+TX1107,N/A,Fiona Gallagher,  Apparel  ,Jeans,,$55.0,West
+TX1029,2026.06.28,N/A,ELECTRONICS,Smartwatch,8,$250.0,West
+TX1197,"April 16, 2026",Oscar Wilde,ELECTRONICS,Smartwatch,3,$250.00,East
+TX1164,"June 23, 2026",Hannah Abbott,Apparel,Jeans,2,,East
+TX1004,2026-03-16,Nancy Drew,  Office Supplies  ,Stapler,3,$8.50,South
+TX1118,N/A,Diana Prince,office supplies,Notebook,10,$4.50,South
+TX1198,04/07/2026,,Office Supplies,Whiteboard,1,$45.0,South
+TX1071,"April 27, 2026",George Clark,  Office Supplies  ,Desk Organizer,3,$25.00,North
+TX1084,N/A,,  Apparel  ,Sneakers,10,  $85.00  ,East
+TX1165,05-May-2026,,apparel,Sneakers,9,$85.0,East
+,2026.06.08,Diana Prince,apparel,T-Shirt,5,,South
+TX1143,N/A,Bob Johnson,Electronics,Laptop,4,,West
+TX1199,N/A,Ian Malcolm,  Office Supplies  ,Desk Organizer,4,$25.0,south
+TX1023,02/28/2026,Alice Smith,  Office Supplies  ,Notebook,6,,East
+TX1018,2026.01.19,Diana Prince,OFFICE SUPPLIES,Notebook,6,4.50,North
+TX1082,2026-03-15,Kevin Bacon,apparel,Jeans,8,,West
+TX1067,2026.02.07,Alice Smith,  Home & Kitchen  ,Vacuum Cleaner,3,299.99,south
+TX1153,05/28/2026,Hannah Abbott,home & kitchen,Toaster,8,$49.99,South
+TX1068,N/A,  GEORGE CLARK  ,  Apparel  ,Jeans,9,,North
+TX1161,2026.04.04,Nancy Drew,APPAREL,Jacket,7,120.00,North
+TX1052,2026-02-04,Evan Wright,  Office Supplies  ,Whiteboard,1,$45.0,South
+TX1112,2026.01.07,Hannah Abbott,Home & Kitchen,Blender,3,$90.0,South
+TX1189,N/A,Fiona Gallagher,  Office Supplies  ,Whiteboard,-1,,
+TX1109,05/24/2026,  fiona gallagher ,  Apparel  ,Jacket,10,$120.0,East
+TX1011,2026.05.31,  diana prince ,electronics,Smartphone,1,$800.0,South
+TX1033,2026.06.09,Alice Smith,Electronics,Laptop,3,1200.00,South
+TX1050,N/A,Hannah Abbott,  Home & Kitchen  ,Coffee Maker,,$120.0,North
+TX1055,N/A,George Clark,Apparel,Sneakers,,$85.00,South
+TX1043,N/A,N/A,OFFICE SUPPLIES,Notebook,2,,South
+TX1045,"June 02, 2026",null,office supplies,Stapler,4,  $8.50  ,West
+TX1115,N/A,Diana Prince,  Apparel  ,Sneakers,5,$85.0,East
+TX1031,"March 01, 2026",Laura Croft,  Apparel  ,Jeans,9,$55.0,North
+TX1038,03/24/2026,Nancy Drew,Apparel,Hoodie,10,45.00,South
+TX1159,2026.04.26,Alice Smith,APPAREL,Hoodie,7,$45.0,West
+TX1174,2026-03-13,N/A,  Home & Kitchen  ,Vacuum Cleaner,7,$299.99,East
+TX1184,2026-04-15,Ian Malcolm,Apparel,Sneakers,5,85.00,North
+TX1133,"March 10, 2026",  kevin bacon ,ELECTRONICS,Smartphone,8,$800.00,South
+TX1058,N/A,  IAN MALCOLM  ,  Office Supplies  ,Whiteboard,7,$45.0,West
+TX1129,03/03/2026,  bob johnson ,electronics,Smartphone,7,$800.00,South
+TX1009,2026-05-16,  julia roberts ,OFFICE SUPPLIES,Desk Organizer,1,$25.0,North
+TX1183,08-Mar-2026,Oscar Wilde,Office Supplies,Desk Organizer,5,,North
+TX1102,N/A,Bob Johnson,OFFICE SUPPLIES,Gel Pen Set,3,$12.00,South
+TX1021,"February 07, 2026",null,ELECTRONICS,Headphones,4,$150.0,South
+TX1077,16-Mar-2026,  ,Home & Kitchen,Coffee Maker,9,120.00,North
+TX1048,"March 31, 2026",Fiona Gallagher,Home & Kitchen,Toaster,8,,North
+TX1061,19-May-2026,Ian Malcolm,Home & Kitchen,Toaster,5,$49.99,South
+TX1147,05-Feb-2026,Evan Wright,  Home & Kitchen  ,Air Fryer,7,  $150.00  ,West
+TX1122,N/A,null,home & kitchen,Blender,8,89.99,North
+TX1176,03/08/2026,Fiona Gallagher,office supplies,Notebook,6,,North
+TX1138,2026.06.20,Oscar Wilde,Electronics,Tablet,,450.00,
+TX1108,13-Jan-2026,Hannah Abbott,apparel,Sneakers,2,$85.0,
+TX1134,05/03/2026,Laura Croft,  Home & Kitchen  ,Vacuum Cleaner,5,299.99,East
+TX1100,2026-02-04,Hannah Abbott,  Electronics  ,Headphones,2,  $150.00  ,South
+TX1145,N/A,  GEORGE CLARK  ,Electronics,Headphones,6,$150.0,West
+,2026.02.23,Charlie Brown,  Apparel  ,T-Shirt,3,,East
+TX1059,N/A,  ,office supplies,Notebook,10,  $4.50  ,East
+TX1151,"June 03, 2026",Julia Roberts,apparel,Jacket,6,$120.00,North
+TX1194,N/A,Ian Malcolm,OFFICE SUPPLIES,Gel Pen Set,7,$12.00,West
+TX1106,2026-05-24,Fiona Gallagher,APPAREL,Hoodie,2,$45.0,South
+TX1139,"June 22, 2026",Michael Scott,ELECTRONICS,Tablet,4,450.00,West
+TX1089,05/12/2026,Nancy Drew,  Home & Kitchen  ,Air Fryer,1,$150.0,north
+TX1172,2026-04-09,Diana Prince,  Electronics  ,Headphones,3,,South
+TX1022,"February 15, 2026",Alice Smith,  Apparel  ,Hoodie,3,$45.0,South
+TX1025,2026.05.14,Kevin Bacon,Home & Kitchen,Toaster,2,$49.99,East
+TX1171,05-Mar-2026,Kevin Bacon,  Office Supplies  ,Notebook,4,4.50,North
+TX1179,2026.02.27,  alice smith ,  Apparel  ,Sneakers,6,85.00,East
+TX1193,2026-02-06,Nancy Drew,Electronics,Headphones,10,  $150.00  ,West
+TX1039,2026.03.13,Laura Croft,HOME & KITCHEN,Blender,7,$90.0,west
+TX1016,05/16/2026,  alice smith ,home & kitchen,Blender,4,,North

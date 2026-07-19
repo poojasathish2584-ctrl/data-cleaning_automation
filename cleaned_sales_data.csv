@@ -1,0 +1,195 @@
+transaction_id,dateof_purchase,customer_name,product_category,productname,quantity_sold,unit_price,store_location,total_revenue
+TX1173,2026-01-05,,Electronics,Laptop,9,1200.0,West,10800.0
+TX1058,2026-03-18,Ian Malcolm,Office Supplies,Whiteboard,7,45.0,West,315.0
+TX1027,2026-03-18,Hannah Abbott,Home & Kitchen,Blender,9,89.99,East,809.91
+TX1180,2026-03-18,Laura Croft,Home & Kitchen,Coffee Maker,6,120.0,East,720.0
+TX1132,2026-03-18,Unknown,Apparel,Jacket,7,120.0,East,840.0
+TX1046,2026-03-18,,Office Supplies,Stapler,8,8.5,West,68.0
+TX1135,2026-03-18,Oscar Wilde,Electronics,Tablet,6,450.0,West,2700.0
+TX1087,2026-03-18,,Home & Kitchen,Air Fryer,8,150.0,South,1200.0
+TX1020,2026-03-18,Nancy Drew,Home & Kitchen,Toaster,8,49.99,South,399.92
+TX1130,2026-03-18,Julia Roberts,Office Supplies,Gel Pen Set,3,12.0,North,36.0
+TX1060,2026-03-18,Nancy Drew,Electronics,Headphones,1,150.0,East,150.0
+TX1150,2026-03-18,Laura Croft,Apparel,Sneakers,7,85.0,South,595.0
+TX1097,2026-03-18,,Apparel,Sneakers,2,85.0,North,170.0
+TX1126,2026-01-17,Alice Smith,Apparel,T-Shirt,7,20.0,East,140.0
+TX1085,2026-02-03,Laura Croft,Apparel,Sneakers,9,85.0,East,765.0
+TX1187,2026-03-18,Alice Smith,Apparel,Jeans,1,55.0,East,55.0
+TX1049,2026-04-14,Nancy Drew,Apparel,Jeans,4,55.0,North,220.0
+TX1056,2026-03-18,Bob Johnson,Electronics,Smartwatch,5,250.0,East,1250.0
+TX1123,2026-03-18,Charlie Brown,Office Supplies,Stapler,9,8.5,North,76.5
+TX1080,2026-03-18,Diana Prince,Home & Kitchen,Vacuum Cleaner,2,299.99,West,599.98
+TX1076,2026-03-18,Fiona Gallagher,Apparel,Jacket,1,120.0,East,120.0
+TX1152,2026-06-15,Alice Smith,Apparel,Sneakers,6,85.0,South,510.0
+TX1185,2026-03-18,George Clark,Office Supplies,Gel Pen Set,7,12.0,West,84.0
+TX1079,2026-03-18,George Clark,Apparel,Sneakers,4,85.0,South,340.0
+TX1001,2026-03-18,Evan Wright,Electronics,Tablet,6,450.0,South,2700.0
+TX1140,2026-03-18,Diana Prince,Electronics,Laptop,7,1200.0,South,8400.0
+TX1034,2026-03-18,Evan Wright,Electronics,Headphones,2,150.0,South,300.0
+TX1162,2026-03-18,Michael Scott,Office Supplies,Whiteboard,3,45.0,East,135.0
+TX1081,2026-03-18,Nancy Drew,Apparel,T-Shirt,8,19.99,North,159.92
+TX1093,2026-03-18,,Office Supplies,Gel Pen Set,10,12.0,East,120.0
+TX1068,2026-03-18,George Clark,Apparel,Jeans,9,55.0,North,495.0
+TX1086,2026-03-18,Diana Prince,Office Supplies,Notebook,6,4.5,South,27.0
+TX1015,2026-03-18,Michael Scott,Home & Kitchen,Coffee Maker,4,120.0,North,480.0
+TX1014,2026-03-18,Charlie Brown,Apparel,T-Shirt,6,20.0,East,120.0
+TX1098,2026-03-18,Bob Johnson,Office Supplies,Stapler,10,8.5,North,85.0
+TX1141,2026-03-26,Nancy Drew,Electronics,Smartphone,10,800.0,North,8000.0
+TX1072,2026-02-03,Alice Smith,Office Supplies,Notebook,6,4.5,East,27.0
+TX1095,2026-03-18,Michael Scott,Electronics,Headphones,2,150.0,West,300.0
+TX1019,2026-03-18,Evan Wright,Home & Kitchen,Toaster,10,49.99,West,499.9
+TX1006,2026-03-18,Charlie Brown,Office Supplies,Whiteboard,10,45.0,West,450.0
+TX1017,2026-03-18,Oscar Wilde,Office Supplies,Gel Pen Set,7,12.0,North,84.0
+TX1120,2026-02-04,Hannah Abbott,Office Supplies,Gel Pen Set,6,12.0,East,72.0
+TX1075,2026-03-18,Charlie Brown,Electronics,Laptop,3,1200.0,West,3600.0
+TX1149,2026-03-18,George Clark,Apparel,Jacket,6,120.0,South,720.0
+TX1145,2026-03-18,George Clark,Electronics,Headphones,6,150.0,West,900.0
+TX1121,2026-03-18,Nancy Drew,Apparel,T-Shirt,3,20.0,South,60.0
+TX1148,2026-03-18,George Clark,Office Supplies,Stapler,7,8.5,East,59.5
+TX1101,2026-03-18,Diana Prince,Office Supplies,Stapler,10,8.5,West,85.0
+TX1069,2026-03-18,Kevin Bacon,Apparel,Jeans,2,55.0,East,110.0
+TX1062,2026-03-18,Nancy Drew,Apparel,T-Shirt,9,19.99,West,179.91
+TX1200,2026-03-18,Julia Roberts,Home & Kitchen,Coffee Maker,2,120.0,West,240.0
+TX1002,2026-03-18,Ian Malcolm,Office Supplies,Notebook,7,4.5,North,31.5
+TX1124,2026-03-18,Alice Smith,Home & Kitchen,Vacuum Cleaner,3,299.99,West,899.97
+TX1070,2026-06-12,Ian Malcolm,Office Supplies,Stapler,2,8.5,South,17.0
+TX1041,2026-03-18,Diana Prince,Office Supplies,Notebook,5,4.5,South,22.5
+TX1064,2026-03-18,Bob Johnson,Apparel,Jeans,9,55.0,North,495.0
+TX1012,2026-03-18,Diana Prince,Home & Kitchen,Blender,7,89.99,North,629.93
+TX1128,2026-03-18,Ian Malcolm,Apparel,Sneakers,5,85.0,West,425.0
+TX1168,2026-03-18,Bob Johnson,Apparel,T-Shirt,10,19.99,North,199.9
+TX1024,2026-02-15,Unknown,Office Supplies,Desk Organizer,10,25.0,,250.0
+TX1190,2026-03-18,Michael Scott,Home & Kitchen,Coffee Maker,4,120.0,South,480.0
+TX1131,2026-03-18,Kevin Bacon,Office Supplies,Stapler,7,8.5,West,59.5
+TX1047,2026-03-24,,Electronics,Headphones,3,150.0,West,450.0
+TX1127,2026-03-18,Bob Johnson,Home & Kitchen,Toaster,3,49.99,North,149.97
+TX1032,2026-03-18,Evan Wright,Apparel,Jacket,8,120.0,West,960.0
+TX1155,2026-03-18,Diana Prince,Office Supplies,Whiteboard,8,45.0,,360.0
+TX1156,2026-03-18,Julia Roberts,Home & Kitchen,Coffee Maker,2,120.0,East,240.0
+TX1091,2026-03-18,Diana Prince,Apparel,Jacket,2,120.0,South,240.0
+TX1160,2026-03-18,Michael Scott,Office Supplies,Gel Pen Set,3,12.0,North,36.0
+TX1100,2026-03-18,Hannah Abbott,Electronics,Headphones,2,150.0,South,300.0
+TX1073,2026-03-18,Kevin Bacon,Office Supplies,Whiteboard,2,45.0,North,90.0
+TX1137,2026-01-16,Alice Smith,Electronics,Laptop,3,1200.0,South,3600.0
+TX1111,2026-03-18,Nancy Drew,Apparel,Jacket,8,120.0,East,960.0
+TX1167,2026-03-18,Oscar Wilde,Office Supplies,Notebook,5,4.5,West,22.5
+TX1065,2026-03-18,Laura Croft,Home & Kitchen,Toaster,6,50.0,East,300.0
+TX1170,2026-03-18,Fiona Gallagher,Home & Kitchen,Air Fryer,4,150.0,West,600.0
+TX1186,2026-03-18,Charlie Brown,Electronics,Tablet,6,450.0,South,2700.0
+TX1169,2026-03-18,George Clark,Electronics,Headphones,5,150.0,South,750.0
+TX1066,2026-03-18,Kevin Bacon,Electronics,Laptop,4,1200.0,South,4800.0
+TX1008,2026-03-18,Alice Smith,Office Supplies,Whiteboard,9,45.0,South,405.0
+TX1116,2026-03-18,Bob Johnson,Office Supplies,Stapler,4,8.5,South,34.0
+TX1163,2026-03-18,Evan Wright,Electronics,Smartphone,1,800.0,South,800.0
+TX1182,2026-03-18,Laura Croft,Electronics,Tablet,9,450.0,North,4050.0
+TX1053,2026-03-18,Hannah Abbott,Home & Kitchen,Vacuum Cleaner,4,300.0,West,1200.0
+TX1158,2026-03-18,Fiona Gallagher,Apparel,Jacket,10,120.0,South,1200.0
+TX1136,2026-03-18,Hannah Abbott,Office Supplies,Desk Organizer,8,25.0,West,200.0
+TX1113,2026-03-18,,Apparel,Hoodie,4,45.0,South,180.0
+TX1083,2026-03-18,Bob Johnson,Home & Kitchen,Air Fryer,9,150.0,West,1350.0
+TX1078,2026-03-18,Nancy Drew,Apparel,Jeans,2,55.0,West,110.0
+TX1054,2026-03-18,Alice Smith,Office Supplies,Notebook,2,4.5,South,9.0
+TX1094,2026-03-18,Hannah Abbott,Electronics,Smartwatch,5,250.0,East,1250.0
+TX1117,2026-03-18,Oscar Wilde,Electronics,Laptop,6,1200.0,South,7200.0
+TX1042,2026-03-18,Kevin Bacon,Electronics,Tablet,8,450.0,West,3600.0
+TX1057,2026-03-18,Michael Scott,Apparel,Jacket,8,120.0,West,960.0
+TX1119,2026-03-18,Michael Scott,Office Supplies,Notebook,5,4.5,West,22.5
+TX1110,2026-03-18,Julia Roberts,Electronics,Laptop,6,1200.0,South,7200.0
+TX1166,2026-02-03,Nancy Drew,Electronics,Laptop,6,1200.0,West,7200.0
+TX1030,2026-03-18,Evan Wright,Office Supplies,Whiteboard,4,45.0,East,180.0
+TX1013,2026-03-18,Diana Prince,Apparel,Hoodie,8,45.0,North,360.0
+TX1088,2026-03-18,Michael Scott,Home & Kitchen,Coffee Maker,5,120.0,North,600.0
+TX1090,2026-03-18,Michael Scott,Apparel,Hoodie,8,45.0,South,360.0
+TX1063,2026-03-18,Alice Smith,Office Supplies,Whiteboard,2,45.0,North,90.0
+TX1036,2026-03-18,George Clark,Home & Kitchen,Blender,10,89.99,East,899.9
+TX1040,2026-03-18,Evan Wright,Office Supplies,Stapler,6,8.5,South,51.0
+TX1146,2026-03-18,Ian Malcolm,Office Supplies,Stapler,5,8.5,South,42.5
+TX1157,2026-05-06,Kevin Bacon,Apparel,Jacket,6,120.0,North,720.0
+TX1105,2026-03-18,Evan Wright,Home & Kitchen,Air Fryer,8,150.0,East,1200.0
+TX1044,2026-03-18,George Clark,Electronics,Smartphone,5,800.0,,4000.0
+TX1003,2026-03-18,Unknown,Electronics,Smartwatch,9,250.0,South,2250.0
+TX1048,2026-03-18,Fiona Gallagher,Home & Kitchen,Toaster,8,49.99,North,399.92
+TX1177,2026-03-18,Fiona Gallagher,Electronics,Smartphone,6,800.0,West,4800.0
+TX1035,2026-03-18,Bob Johnson,Office Supplies,Desk Organizer,10,25.0,East,250.0
+TX1096,2026-04-05,Evan Wright,Electronics,Smartwatch,9,250.0,East,2250.0
+TX1007,2026-03-18,Michael Scott,Apparel,Jeans,9,55.0,East,495.0
+TX1178,2026-01-10,Michael Scott,Apparel,Hoodie,4,45.0,East,180.0
+TX1175,2026-03-18,Bob Johnson,Electronics,Headphones,6,150.0,North,900.0
+TX1114,2026-05-03,George Clark,Office Supplies,Whiteboard,5,45.0,East,225.0
+TX1051,2026-03-18,Nancy Drew,Office Supplies,Whiteboard,7,45.0,South,315.0
+TX1005,2026-03-18,Laura Croft,Electronics,Smartphone,6,800.0,East,4800.0
+TX1103,2026-03-18,Ian Malcolm,Office Supplies,Gel Pen Set,3,12.0,South,36.0
+TX1037,2026-03-18,Alice Smith,Electronics,Smartwatch,8,250.0,West,2000.0
+TX1104,2026-03-28,Alice Smith,Electronics,Tablet,4,450.0,East,1800.0
+TX1154,2026-03-18,Fiona Gallagher,Apparel,Sneakers,6,85.0,North,510.0
+TX1195,2026-02-16,Fiona Gallagher,Home & Kitchen,Vacuum Cleaner,8,299.99,South,2399.92
+TX1010,2026-03-18,Ian Malcolm,Apparel,Hoodie,5,45.0,West,225.0
+TX1191,2026-03-18,Diana Prince,Office Supplies,Whiteboard,6,45.0,West,270.0
+TX1125,2026-03-18,Ian Malcolm,Apparel,Sneakers,6,85.0,,510.0
+TX1099,2026-03-18,Diana Prince,Home & Kitchen,Air Fryer,9,150.0,East,1350.0
+TX1115,2026-03-18,Diana Prince,Apparel,Sneakers,5,85.0,East,425.0
+TX1196,2026-03-18,Laura Croft,Office Supplies,Gel Pen Set,2,12.0,West,24.0
+TX1074,2026-03-18,Evan Wright,Office Supplies,Desk Organizer,3,25.0,North,75.0
+TX1144,2026-03-18,Diana Prince,Apparel,Hoodie,2,45.0,North,90.0
+TX1026,2026-03-18,Ian Malcolm,Apparel,Hoodie,6,45.0,South,270.0
+TX1165,2026-03-18,,Apparel,Sneakers,9,85.0,East,765.0
+TX1107,2026-03-18,Fiona Gallagher,Apparel,Jeans,6,55.0,West,330.0
+TX1029,2026-06-28,,Electronics,Smartwatch,8,250.0,West,2000.0
+TX1197,2026-03-18,Oscar Wilde,Electronics,Smartwatch,3,250.0,East,750.0
+TX1164,2026-03-18,Hannah Abbott,Apparel,Jeans,2,55.0,East,110.0
+TX1004,2026-03-18,Nancy Drew,Office Supplies,Stapler,3,8.5,South,25.5
+TX1118,2026-03-18,Diana Prince,Office Supplies,Notebook,10,4.5,South,45.0
+TX1198,2026-03-18,,Office Supplies,Whiteboard,1,45.0,South,45.0
+TX1071,2026-03-18,George Clark,Office Supplies,Desk Organizer,3,25.0,North,75.0
+TX1084,2026-03-18,,Apparel,Sneakers,10,85.0,East,850.0
+TX1143,2026-03-18,Bob Johnson,Electronics,Laptop,4,1200.0,West,4800.0
+TX1199,2026-03-18,Ian Malcolm,Office Supplies,Desk Organizer,4,25.0,South,100.0
+TX1023,2026-03-18,Alice Smith,Office Supplies,Notebook,6,4.5,East,27.0
+TX1018,2026-01-19,Diana Prince,Office Supplies,Notebook,6,4.5,North,27.0
+TX1082,2026-03-18,Kevin Bacon,Apparel,Jeans,8,55.0,West,440.0
+TX1067,2026-02-07,Alice Smith,Home & Kitchen,Vacuum Cleaner,3,299.99,South,899.97
+TX1153,2026-03-18,Hannah Abbott,Home & Kitchen,Toaster,8,49.99,South,399.92
+TX1161,2026-04-04,Nancy Drew,Apparel,Jacket,7,120.0,North,840.0
+TX1052,2026-03-18,Evan Wright,Office Supplies,Whiteboard,1,45.0,South,45.0
+TX1112,2026-01-07,Hannah Abbott,Home & Kitchen,Blender,3,90.0,South,270.0
+TX1189,2026-03-18,Fiona Gallagher,Office Supplies,Whiteboard,6,45.0,,270.0
+TX1109,2026-03-18,Fiona Gallagher,Apparel,Jacket,10,120.0,East,1200.0
+TX1011,2026-05-31,Diana Prince,Electronics,Smartphone,1,800.0,South,800.0
+TX1033,2026-06-09,Alice Smith,Electronics,Laptop,3,1200.0,South,3600.0
+TX1050,2026-03-18,Hannah Abbott,Home & Kitchen,Coffee Maker,6,120.0,North,720.0
+TX1055,2026-03-18,George Clark,Apparel,Sneakers,6,85.0,South,510.0
+TX1043,2026-03-18,,Office Supplies,Notebook,2,4.5,South,9.0
+TX1045,2026-03-18,,Office Supplies,Stapler,4,8.5,West,34.0
+TX1031,2026-03-18,Laura Croft,Apparel,Jeans,9,55.0,North,495.0
+TX1038,2026-03-18,Nancy Drew,Apparel,Hoodie,10,45.0,South,450.0
+TX1159,2026-04-26,Alice Smith,Apparel,Hoodie,7,45.0,West,315.0
+TX1174,2026-03-18,,Home & Kitchen,Vacuum Cleaner,7,299.99,East,2099.93
+TX1184,2026-03-18,Ian Malcolm,Apparel,Sneakers,5,85.0,North,425.0
+TX1133,2026-03-18,Kevin Bacon,Electronics,Smartphone,8,800.0,South,6400.0
+TX1129,2026-03-18,Bob Johnson,Electronics,Smartphone,7,800.0,South,5600.0
+TX1009,2026-03-18,Julia Roberts,Office Supplies,Desk Organizer,1,25.0,North,25.0
+TX1183,2026-03-18,Oscar Wilde,Office Supplies,Desk Organizer,5,25.0,North,125.0
+TX1102,2026-03-18,Bob Johnson,Office Supplies,Gel Pen Set,3,12.0,South,36.0
+TX1021,2026-03-18,,Electronics,Headphones,4,150.0,South,600.0
+TX1077,2026-03-18,Unknown,Home & Kitchen,Coffee Maker,9,120.0,North,1080.0
+TX1061,2026-03-18,Ian Malcolm,Home & Kitchen,Toaster,5,49.99,South,249.95
+TX1147,2026-03-18,Evan Wright,Home & Kitchen,Air Fryer,7,150.0,West,1050.0
+TX1122,2026-03-18,,Home & Kitchen,Blender,8,89.99,North,719.92
+TX1176,2026-03-18,Fiona Gallagher,Office Supplies,Notebook,6,4.5,North,27.0
+TX1138,2026-06-20,Oscar Wilde,Electronics,Tablet,6,450.0,,2700.0
+TX1108,2026-03-18,Hannah Abbott,Apparel,Sneakers,2,85.0,,170.0
+TX1134,2026-03-18,Laura Croft,Home & Kitchen,Vacuum Cleaner,5,299.99,East,1499.95
+TX1059,2026-03-18,Unknown,Office Supplies,Notebook,10,4.5,East,45.0
+TX1151,2026-03-18,Julia Roberts,Apparel,Jacket,6,120.0,North,720.0
+TX1194,2026-03-18,Ian Malcolm,Office Supplies,Gel Pen Set,7,12.0,West,84.0
+TX1106,2026-03-18,Fiona Gallagher,Apparel,Hoodie,2,45.0,South,90.0
+TX1139,2026-03-18,Michael Scott,Electronics,Tablet,4,450.0,West,1800.0
+TX1089,2026-03-18,Nancy Drew,Home & Kitchen,Air Fryer,1,150.0,North,150.0
+TX1172,2026-03-18,Diana Prince,Electronics,Headphones,3,150.0,South,450.0
+TX1022,2026-03-18,Alice Smith,Apparel,Hoodie,3,45.0,South,135.0
+TX1025,2026-05-14,Kevin Bacon,Home & Kitchen,Toaster,2,49.99,East,99.98
+TX1171,2026-03-18,Kevin Bacon,Office Supplies,Notebook,4,4.5,North,18.0
+TX1179,2026-02-27,Alice Smith,Apparel,Sneakers,6,85.0,East,510.0
+TX1193,2026-03-18,Nancy Drew,Electronics,Headphones,10,150.0,West,1500.0
+TX1039,2026-03-13,Laura Croft,Home & Kitchen,Blender,7,90.0,West,630.0
+TX1016,2026-03-18,Alice Smith,Home & Kitchen,Blender,4,89.99,North,359.96
